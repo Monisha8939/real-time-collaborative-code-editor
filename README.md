@@ -58,6 +58,9 @@ User 3 ─────┘                                      │
                                                    ▼
                                             Room Management
                                             & Code Synchronization
+```
+
+
 ## How It Works
 
 1. A user opens the application.
@@ -94,7 +97,7 @@ real-time-collaborative-code-editor/
 │   └── package-lock.json
 │
 └── README.md
-
+```
 ## Installation and Setup
 ### 1. Clone the Repository
 git clone https://github.com/Monisha8939/real-time-collaborative-code-editor.git
